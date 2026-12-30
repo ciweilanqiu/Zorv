@@ -808,7 +808,7 @@ export function App() {
             <div className="docs-drawer" role="region" aria-label="Local documents">
               <div className="docs-drawer-header">
                 <strong>Local Documents</strong>
-                <button type="button" className="btn" onClick={createNewDocument}>
+                <button type="button" className="btn" aria-label="New document" onClick={createNewDocument}>
                   + New
                 </button>
               </div>
